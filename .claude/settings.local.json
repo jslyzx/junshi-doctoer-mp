@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(New-Item -ItemType Directory -Force -Path \"E:\\\\temp\\\\junshi-doctor\\\\src\\\\layouts\")",
+      "Bash(Out-Null)",
+      "Bash(\"E:/temp/junshi-doctor/src/layouts/tabbar.vue\" << 'ENDOFFILE'\n<script lang=\"ts\" setup>\nconst router = useRouter\\(\\)\nconst { activeTabbar, getTabbarItemValue, setTabbarItemActive, tabbarList } = useTabbar\\(\\)\n\nfunction handleTabbarChange\\({ value }: { value: string }\\) {\n  const target = tabbarList.value.find\\(item => item.name === value\\)\n  if \\(target\\) {\n    setTabbarItemActive\\(value\\)\n    uni.switchTab\\({\n      url: target.path,\n      fail: \\(err\\) => {\n        console.error\\('switchTab failed:', err\\)\n        // Fallback for H5\n        uni.navigateTo\\({ url: target.path }\\)\n      }\n    }\\)\n  }\n}\n\nonMounted\\(\\(\\) => {\n  // #ifdef MP-WEIXIN\n  uni.hideTabBar\\(\\)\n  // #endif\n}\\)\n</script>\n\n<script lang=\"ts\">\nexport default {\n  options: {\n    addGlobalClass: true,\n    virtualHost: true,\n    styleIsolation: 'shared',\n  },\n}\n</script>\n\n<template>\n  <view class=\"layout-wrapper\">\n    <view class=\"content-wrapper\">\n      <slot />\n    </view>\n    <wd-tabbar\n      :model-value=\"activeTabbar.name\" \n      bordered \n      safe-area-inset-bottom \n      fixed\n      @change=\"handleTabbarChange\"\n    >\n      <wd-tabbar-item\n        v-for=\"\\(item, index\\) in tabbarList\" \n        :key=\"index\" \n        :name=\"item.name\"\n        :value=\"getTabbarItemValue\\(item.name\\)\" \n        :title=\"item.title\" \n        :icon=\"item.icon\"\n      />\n    </wd-tabbar>\n  </view>\n</template>\n\n<style lang=\"scss\" scoped>\n.layout-wrapper {\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n}\n\n.content-wrapper {\n  flex: 1;\n}\n</style>\nENDOFFILE)",
+      "Bash(powershell.exe -File:*)",
+      "Bash(powershell:*)",
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(node --version:*)",
+      "Bash(node:*)"
+    ]
+  }
+}

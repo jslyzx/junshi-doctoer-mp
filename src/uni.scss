@@ -1,0 +1,56 @@
+/* uni.scss */
+
+/* Project Specific Styles */
+$primary-color: #0052D9;
+$success-color: #2BA471;
+$warning-color: #E37318;
+$danger-color: #D54941;
+
+/* behavior related colors */
+$uni-color-primary: #0052D9;
+$uni-color-success: #2BA471;
+$uni-color-warning: #E37318;
+$uni-color-error: #D54941;
+
+/* text basic color */
+$uni-text-color: #1D2129;
+$uni-text-color-inverse: #fff;
+$uni-text-color-grey: #86909C;
+$uni-text-color-placeholder: #C9CDD4;
+$uni-text-color-disable: #E5E6EB;
+
+/* background color */
+$uni-bg-color: #fff;
+$uni-bg-color-grey: #F2F3F5;
+$uni-bg-color-hover: #F7F8FA;
+$uni-bg-color-mask: rgba(0, 0, 0, 0.4);
+
+/* border color */
+$uni-border-color: #E5E6EB;
+
+/* font size */
+$uni-font-size-sm: 12px;
+$uni-font-size-base: 14px;
+$uni-font-size-lg: 16px;
+
+/* image size */
+$uni-img-size-sm: 20px;
+$uni-img-size-base: 26px;
+$uni-img-size-lg: 40px;
+
+/* border radius */
+$uni-border-radius-sm: 2px;
+$uni-border-radius-base: 4px;
+$uni-border-radius-lg: 8px;
+$uni-border-radius-circle: 50%;
+
+/* spacing */
+$uni-spacing-row-sm: 5px;
+$uni-spacing-row-base: 10px;
+$uni-spacing-row-lg: 15px;
+$uni-spacing-col-sm: 4px;
+$uni-spacing-col-base: 8px;
+$uni-spacing-col-lg: 12px;
+
+/* opacity */
+$uni-opacity-disabled: 0.3;
